@@ -92,7 +92,11 @@ export default function App() {
         <p>我还是在乎你。如果还有以后，我会慢慢来。</p>
         <p>你不用马上回复，也不用马上决定。我想把可能留着。</p>
         <p>这页不是结束，也不想让它结束。你要是还想说话，我一定在。</p>
+        
+        <hr />
+        <p>我可以错过任何人，但唯独不想错过你，错了可以改，但错过了真的什么都没有了。</p>
         <p className="last">Babe，我爱你</p>
+        <a className="night" href="https://zuyu109.github.io/adventure/">走这条夜路</a>
       </main>
       </div>
     </div>
